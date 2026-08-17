@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_program2_print_class",
+  "source_file": "Program2.sas",
+  "source_blob_sha": "a14ef4fd3b698c41cc638b4ddb9fd29e6c4e516b",
+  "source_commit": "c3395000894f1164253061558add19d230f6e192",
+  "notes": "Program2.sas prints sashelp.class (the built-in SAS demo dataset) twice via PROC PRINT; the second PROC PRINT in the source file has no closing RUN statement, so we added the trailing RUN to make the second call execute -- no other logic changed. Runs unmodified otherwise: no external data, no libname, no hardcoded path."
+}
